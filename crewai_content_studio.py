@@ -96,7 +96,7 @@ def get_channel_evidence(channel_url, topic):
 
 
 def run_content_crew(topic, audience, tone, source_data, model_name):
-    llm = LLM(model=f"groq/{model_name}", temperature=0.2, max_tokens=1700)
+    llm = LLM(model=f"groq/{model_name}", temperature=0.2, max_tokens=3500)
     researcher = Agent(
         role="Evidence Researcher",
         goal="Extract relevant, verifiable points about {topic} from the supplied source only.",
