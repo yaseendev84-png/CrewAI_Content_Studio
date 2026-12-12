@@ -1,0 +1,6 @@
+crewai[litellm]
+streamlit
+python-dotenv
+yt-dlp
+youtube-transcript-api
+cryptography==48.0.1
